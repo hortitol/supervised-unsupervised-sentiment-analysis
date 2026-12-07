@@ -31,8 +31,8 @@ The experiments show that the supervised Random Forest model achieves better cla
 
 ## Authors
 
+- [**Uriel Gil Palma**](https://github.com/urielopp)
 - **Hugo Ortí Toledo**
-- **Uriel Gil Palma**
 
 ## Repository Structure
 
